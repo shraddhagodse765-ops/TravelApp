@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💰 Travel Expenses"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="25dp" />
+
+        <!-- Expense Name -->
+        <EditText
+            android:id="@+id/etExpenseName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Expense Name"
+            android:inputType="text"
+            android:padding="15dp" />
+
+        <!-- Amount -->
+        <EditText
+            android:id="@+id/etExpenseAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Amount (₹)"
+            android:inputType="numberDecimal"
+            android:padding="15dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- Category -->
+        <EditText
+            android:id="@+id/etExpenseCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category (Food, Hotel, Travel...)"
+            android:inputType="text"
+            android:padding="15dp"
+            android:layout_marginTop="12dp" />
+
+        <!-- Add Expense -->
+        <Button
+            android:id="@+id/btnAddExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADD EXPENSE"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp" />
+
+        <!-- Total Expense -->
+        <TextView
+            android:id="@+id/tvTotalExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Expenses: ₹0.00"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="15dp" />
+
+        <!-- Expense Summary -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Expense Summary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvFoodExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍔 Food: ₹0.00"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:background="#FFF3E0" />
+
+        <TextView
+            android:id="@+id/tvHotelExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏨 Hotel: ₹0.00"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="#E3F2FD" />
+
+        <TextView
+            android:id="@+id/tvTravelExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚗 Travel: ₹0.00"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="#E8F5E9" />
+
+        <TextView
+            android:id="@+id/tvOtherExpense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📦 Other: ₹0.00"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp"
+            android:background="#F3E5F5" />
+
+        <!-- Saved Expenses -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Expenses"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="10dp" />
+
+        <ListView
+            android:id="@+id/listExpenses"
+            android:layout_width="match_parent"
+            android:layout_height="450dp"
+            android:nestedScrollingEnabled="true" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="14dp"
+    android:background="#E3F2FD">
+
+    <!-- Saved Photo -->
+    <ImageView
+        android:id="@+id/imgSavedMemory"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:scaleType="centerCrop"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:contentDescription="Saved trip photo" />
+
+    <!-- Memory Description -->
+    <TextView
+        android:id="@+id/tvSavedMemory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trip memory"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:padding="12dp"
+        android:lineSpacingExtra="3dp" />
+
+    <!-- Delete -->
+    <Button
+        android:id="@+id/btnDeleteMemory"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="🗑️ DELETE MEMORY"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginTop="5dp"
+        android:contentDescription="Delete trip memory" />
+
+</LinearLayout>

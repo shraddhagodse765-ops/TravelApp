@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="etDestination" type="id" />
+    <item name="etStartDate" type="id" />
+    <item name="etEndDate" type="id" />
+    <item name="etBudget" type="id" />
+    <item name="btnSaveTrip" type="id" />
+
+</resources>

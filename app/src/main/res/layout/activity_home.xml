@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✈️ Travel App"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan • Explore • Travel • Remember"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="25dp" />
+
+        <!-- Summary -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 My Travel Summary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Trips Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#E8F5E9"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🗺️ Trips"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTripCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Trips: 0"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Expenses Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFF3E0"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💰 Expenses"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvExpenseTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Expenses: ₹0.00"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Memories Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#E3F2FD"
+            android:layout_marginBottom="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📸 Memories"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvMemoryCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Memories: 0"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Travel Features -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✨ Travel Features"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Plan Trip -->
+        <Button
+            android:id="@+id/btnPlanTrip"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="🗓️  PLAN A TRIP"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Explore -->
+        <Button
+            android:id="@+id/btnExplore"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="🌍  EXPLORE DESTINATIONS"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- My Trips -->
+        <Button
+            android:id="@+id/btnMyTrips"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="🗺️  MY TRIPS"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Expenses -->
+        <Button
+            android:id="@+id/btnExpenses"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="💰  TRACK EXPENSES"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Memories -->
+        <Button
+            android:id="@+id/btnTripMemories"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="📸  TRIP MEMORIES"
+            android:textSize="17sp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Profile -->
+        <Button
+            android:id="@+id/btnProfile"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="👤  PROFILE"
+            android:textSize="17sp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
